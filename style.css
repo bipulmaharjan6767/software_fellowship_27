@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+    background-color: aquamarine;
+    padding: 15px 40px ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav >ul{
+    text-decoration: none;
+    list-style: none;
+}
+main{
+    width: 80%;
+    margin: 40px auto;
+}
+button[type="submit"]{
+    background-color: aquamarine;
+}
